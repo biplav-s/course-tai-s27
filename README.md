@@ -1,10 +1,11 @@
-# Material for CSCE 581: Trusted Artificial Intelligence (Spring 2026) 
+# Material for CSCE 581: Trusted Artificial Intelligence (Spring 2027) 
 
 Prof. Biplav Srivastava, AI Institute, University of South Carolina
-Spring 2026, [Course Website](https://sites.google.com/site/biplavsrivastava/teaching/ai-csce-581-spring-2026-trusted-ai)
+Spring 2027, [Course Website](https://sites.google.com/site/biplavsrivastava/teaching/ai-csce-581-spring-2026-trusted-ai)
 
 
 ## Github of previous and related courses
+1. Spring 2026, CSCE 581 Github - [Trusted Artificial Intelligence](https://github.com/biplav-s/course-tai-s26), Website - [Course Website](https://sites.google.com/site/biplavsrivastava/teaching/ai-csce-581-spring-2026-trusted-ai)
 1. Fall 2025, CSCE 580 Github - [Introduction to Artificial Intelligence](https://github.com/biplav-s/course-ai-f25), Website - [Course Website](https://sites.google.com/site/biplavsrivastava/teaching/ai-csce-580-fall-2025-intro-to-ai)
 2. Spring 2025, CSCE 581 Github - [Trusted Artificial Intelligence](https://github.com/biplav-s/course-tai-s25), Website - [Course Website](https://sites.google.com/site/biplavsrivastava/teaching/ai-csce-581-spring-2025-trusted-ai)
 3. Fall 2024, CSCE 580 Github - [Introduction to Artificial Intelligence](https://github.com/biplav-s/course-ai-f24), Website - [Course Website](https://sites.google.com/site/biplavsrivastava/teaching/ai-csce-580-fall-2024-intro-to-ai)
@@ -16,11 +17,12 @@ Spring 2026, [Course Website](https://sites.google.com/site/biplavsrivastava/tea
 
 # Notable Moments
 ## Select projects that attending students agreed to make public
-<!-- _Upon course completion_ -->
-1. [Women basketball outcome](https://github.com/kmarren/WomensBasketball-csce581Spring2026), by Kennedy Marren (2026)
+<!-- _Upon course completion_ 
+1. [Women basketball outcome](https://github.com/kmarren/WomensBasketball-csce581Spring2026), by Kennedy Marren (2026) -->
    
 ## Select projects from previous courses that students agreed to make public
-1. Student attendance system - using paper-based checkin to analyze attendance. Highlighted efforts by
+1. [Women basketball outcome](https://github.com/kmarren/WomensBasketball-csce581Spring2026), by Kennedy Marren (2026)
+2. Student attendance system - using paper-based checkin to analyze attendance. Highlighted efforts by
    <!-- [Suprawee Pongpeeradech](https://github.com/tysuprawee/AIAttendance-csce580fall2025/blob/main/report.md), -->
    [Yamuna Bobbala](https://github.com/Ybobbala/AIAttendance-csce580fall2025/blob/main/code/AIAttendance.ipynb), and [Eli Hatcher](https://github.com/elijahleo/AIAttendance-csce580fall2025/), 2025.
 3. Using fire department data, weather and traffic to forecast weekly demand, by S. Teja Palladi ([Demo app](https://drive.google.com/file/d/1mCFyvS4fP_xXq0FLxAc8Q23kzR_l_YOf/view?usp=sharing), 2025). 
