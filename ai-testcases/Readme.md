@@ -7,6 +7,9 @@
 4. Commit
 5. We will merge your changes.
 
+# Example testcases by students
+- See from Spring 2026 course - [examples from quiz and projects](https://github.com/biplav-s/course-tai-s26/tree/main/ai-testcases).
+
 ## For more details
 - See resources of upcoming book - [Building Trustworthy Chatbots](https://github.com/biplav-s/book-trustworthy-chatbot/)
 
